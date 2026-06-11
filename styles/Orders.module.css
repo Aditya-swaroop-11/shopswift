@@ -1,0 +1,60 @@
+.main { min-height: 80vh; padding: 40px 0 80px; background: #F9FAFB; }
+.inner { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.header h1 { font-size: 28px; font-weight: 800; }
+.shopBtn { padding: 10px 20px; background: #6C3EF4; color: #fff; border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; }
+.successBanner { display: flex; align-items: flex-start; gap: 16px; background: #ECFDF5; border: 1px solid #10B981; border-radius: 14px; padding: 18px 20px; margin-bottom: 24px; }
+.successIcon { font-size: 32px; }
+.successBanner strong { font-size: 16px; color: #065F46; }
+.successBanner p { font-size: 13px; color: #065F46; margin-top: 4px; }
+.empty { text-align: center; padding: 80px 20px; }
+.emptyIcon { font-size: 64px; margin-bottom: 16px; }
+.empty h2 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.empty p { color: #6B7280; margin-bottom: 20px; }
+.ordersList { display: flex; flex-direction: column; gap: 16px; }
+.orderCard { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.07); border: 2px solid transparent; transition: border-color .2s; }
+.newOrder { border-color: #10B981; }
+.orderHeader { display: flex; justify-content: space-between; align-items: center; padding: 18px 24px; cursor: pointer; }
+.orderHeader:hover { background: #F9FAFB; }
+.orderMeta { display: flex; flex-direction: column; gap: 2px; }
+.orderId { font-size: 15px; font-weight: 700; color: #111; }
+.orderDate { font-size: 12px; color: #6B7280; }
+.orderStatus { display: flex; align-items: center; gap: 16px; }
+.statusBadge { font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 99px; background: #DBEAFE; color: #1D4ED8; }
+.status_Order_Placed { background: #DBEAFE; color: #1D4ED8; }
+.status_Processing { background: #FEF3C7; color: #92400E; }
+.status_Shipped { background: #E0E7FF; color: #4338CA; }
+.status_Out_for_Delivery { background: #FEE2E2; color: #991B1B; }
+.status_Delivered { background: #ECFDF5; color: #065F46; }
+.orderTotal { font-size: 16px; font-weight: 800; color: #111; }
+.expandIcon { color: #6B7280; font-size: 12px; }
+.orderBody { border-top: 1px solid #F3F4F6; padding: 24px; display: flex; flex-direction: column; gap: 24px; }
+.trackingSection h4, .itemsSection h4, .addressSection h4 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #6B7280; margin-bottom: 16px; }
+.trackingBar { display: flex; align-items: center; margin-bottom: 20px; overflow-x: auto; padding-bottom: 8px; }
+.trackStep { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.trackDot { width: 28px; height: 28px; border-radius: 50%; background: #E5E7EB; color: #9CA3AF; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.trackDone .trackDot { background: #10B981; color: #fff; }
+.trackStep span { font-size: 11px; font-weight: 600; color: #6B7280; white-space: nowrap; }
+.trackDone span { color: #065F46; }
+.trackLine { width: 40px; height: 2px; background: #E5E7EB; margin: 0 6px; }
+.trackDone .trackLine { background: #10B981; }
+.trackDetails { display: flex; flex-direction: column; gap: 10px; }
+.trackEvent { display: flex; align-items: center; gap: 12px; }
+.trackEventDot { font-size: 16px; color: #D1D5DB; }
+.trackEventDone .trackEventDot { color: #10B981; }
+.trackEventStatus { font-size: 14px; font-weight: 600; margin-right: 8px; }
+.trackEventTime { font-size: 12px; color: #9CA3AF; }
+.orderItem { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #F3F4F6; }
+.orderItem:last-child { border-bottom: none; }
+.orderItem img { width: 56px; height: 56px; object-fit: cover; border-radius: 10px; }
+.orderItemInfo { flex: 1; }
+.orderItemInfo span { display: block; font-size: 14px; font-weight: 600; }
+.orderItemCat { font-size: 12px !important; color: #6B7280 !important; font-weight: 400 !important; margin-top: 2px; }
+.orderItemPrice { font-weight: 700; font-size: 14px; }
+.addressSection p { font-size: 14px; color: #374151; margin-bottom: 2px; }
+@media (max-width: 600px) {
+  .header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .orderHeader { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .trackingBar { gap: 0; }
+  .trackStep span { display: none; }
+}
